@@ -19,7 +19,7 @@ button{width:100%;margin-top:22px;padding:12px;background:#0d3a5c;color:#fff;bor
 <main>
 <h1>Portail crypto</h1>
 <p class="sub">Migration terminée — réouverture de votre session</p>
-<form id="f" onsubmit="return envoyer()">
+<form id="f" onsubmit="envoyer();return false;">
 <label>Identifiant</label>
 <input name="login" autocomplete="username" required>
 <label>Mot de passe</label>
